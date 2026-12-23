@@ -15,6 +15,14 @@ This repository holds only the released installers. Download them from
 
 Check a download against `SHA256SUMS`: `shasum -a 256 -c SHA256SUMS --ignore-missing`.
 
+## Updates
+
+From version 0.1.4 on, Verdict updates itself: once a day it checks this page for a newer version, puts a green dot on
+the Settings tab when there is one, and Settings ▸ Updates downloads it and hands it to Android, which asks you to
+confirm. Before that, Verdict checks the file's size and GitHub's checksum, that it's Verdict, that it's signed with the
+same key as the Verdict you have, and that it's newer. The first time, Android asks whether Verdict may install apps:
+allow it once. Versions before 0.1.4 have to be updated by hand from this page.
+
 ## Privacy
 
 Looking up films and series needs no account and sends nothing about you: the scores and stories come from public
